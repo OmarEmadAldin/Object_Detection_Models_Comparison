@@ -4,7 +4,7 @@ Compare **6 pretrained COCO detectors** side-by-side — 4 classical CNN-based a
 
 The models are [SSD MobileNet v3 , YOLOv5s , YOLOv8s , Faster R-CNN , DETR , RFDETR]
 
-This framework implements a multi-model inference pipeline for synchronized object detection benchmarking across heterogeneous architectures:
+This framework implements a multi-model inference pipeline for synchronized object detection benchmarking across diff architectures:
 
 - Single input stream (image/video/webcam)
 - Parallel inference across 6 detectors
